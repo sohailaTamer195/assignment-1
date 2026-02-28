@@ -1,0 +1,38 @@
+Essay questions:
+1.
+forEach:
+Array method,executes a function for each element,
+cannot use break or continue,and does not wait for await properly.
+
+for...of:
+Loop statement,works with any iterable (arrays, strings, maps, sets),
+can use break,continue ,and works correctly with async/await.
+
+2.
+ Hoisting: means JavaScript moves variable and function declarations to the top of their scope before execution.
+TDZ: happens with let and const,variables are hoisted but cannot be accessed before declaration.
+
+3. 
+== (Loose Equality):
+Compares values only,and automatically converts types if they are different
+=== (Strict Equality):
+ Compares value AND type,and does not convert types.
+
+ 4.
+ try-catch is used to handle errors without stopping the program,f an error happens inside try,
+JavaScript immediately jumps to catch instead of crashing the program.
+
+ In async operations (like fetch, API calls, database calls), errors often happen because 
+ internet connection fails ,Server is down, Invalid response,
+ Promise gets rejected, and If we don’t handle these errors the app may crash.
+
+ 5. 
+ conversion: I manually change the type.
+ example: Number("123")  // 123  (string → number)
+String(100)   // "100" (number → string)
+
+coercion: JavaScript automatically changes the type.
+example: "5" + 2    // "52" 
+Number 2 becomes a string → result is string.
+"5" - 2    // 3
+String "5" becomes number → result is number.
